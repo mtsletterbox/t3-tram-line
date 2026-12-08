@@ -2,11 +2,10 @@
 
 A browser-based, interactive Three.js tram-line simulator for the fictional Copperloop T3. Operate an articulated tram around a three-station loop, switch between automatic and manual driving, manage speed and dwell time, and explore the procedural city with configurable cameras, lighting, haze, passenger flow, and sound.
 
-## Play
+## Project links
 
-Once GitHub Pages is enabled, the simulator will be available at:
-
-https://mtsletterbox.github.io/t3-tram-line/
+- **Live simulator:** https://mtsletterbox.github.io/t3-tram-line/
+- **Public GitHub repository:** https://github.com/mtsletterbox/t3-tram-line
 
 ## Run locally
 
