@@ -4,9 +4,11 @@
   "private": true,
   "description": "Browser smoke tests for the Copperloop T3 tram simulator",
   "scripts": {
-    "test:browser": "node scripts/browser_smoke.cjs"
+    "test:browser": "node scripts/browser_smoke.cjs",
+    "audit:performance": "node scripts/lighthouse_audit.cjs"
   },
   "devDependencies": {
+    "lighthouse": "^13.7.0",
     "playwright": "^1.52.0"
   }
 }
