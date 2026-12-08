@@ -1,0 +1,12 @@
+{
+  "name": "t3-tram-line",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser smoke tests for the Copperloop T3 tram simulator",
+  "scripts": {
+    "test:browser": "node scripts/browser_smoke.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.52.0"
+  }
+}
